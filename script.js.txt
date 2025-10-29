@@ -1,0 +1,17 @@
+// script.js
+const listaCarrito = document.getElementById('lista-carrito');
+
+function agregarAlCarrito(producto) {
+  const item = document.createElement('li');
+  item.textContent = producto;
+  listaCarrito.appendChild(item);
+}
+
+
+function enviarFormulario(event) {
+  event.preventDefault();
+  alert("Gracias por tu mensaje. Te contactaremos pronto.");
+}
+function simularPago() {
+  alert("Compra realizada con éxito. ¡Gracias por elegir Elegance Boutique!");
+}
